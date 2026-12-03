@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-12-02T17:42:24.286540Z",
+ "fetched_at_utc": "2026-12-03T13:41:33.428097Z",
  "source": "yfinance",
  "degraded": true,
  "validation": {
-  "spy_max_diff_pct": 0.008,
+  "spy_max_diff_pct": 0.0,
   "vix_max_diff_pct": 13.207,
-  "qqq_spy_ret_corr_10d": 0.941,
+  "qqq_spy_ret_corr_10d": 0.943,
   "fmp_vs_yf_date_gap_days": 0,
   "passed": false
  },
@@ -17,7 +17,7 @@
   "last_date": "2026-12-02"
  },
  "vix": {
-  "rows": 858,
-  "last_date": "2026-12-02"
+  "rows": 859,
+  "last_date": "2026-12-03"
  }
 }
