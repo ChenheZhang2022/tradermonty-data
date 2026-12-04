@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-03T21:41:45.460933Z",
+ "fetched_at_utc": "2026-12-04T11:10:22.409897Z",
  "source": "yfinance",
  "degraded": true,
  "validation": {
@@ -17,7 +17,7 @@
   "last_date": "2026-12-03"
  },
  "vix": {
-  "rows": 859,
-  "last_date": "2026-12-03"
+  "rows": 860,
+  "last_date": "2026-12-04"
  }
 }
