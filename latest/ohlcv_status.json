@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-12-22T18:08:02.562728Z",
+ "fetched_at_utc": "2026-12-23T02:44:23.910589Z",
  "source": "yfinance",
  "degraded": true,
  "validation": {
-  "spy_max_diff_pct": 0.017,
+  "spy_max_diff_pct": 0.0,
   "vix_max_diff_pct": 18.338,
-  "qqq_spy_ret_corr_10d": 0.915,
+  "qqq_spy_ret_corr_10d": 0.932,
   "fmp_vs_yf_date_gap_days": 0,
   "passed": false
  },
