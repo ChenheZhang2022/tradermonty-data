@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-12-31T02:55:26.004180Z",
+ "fetched_at_utc": "2026-12-31T18:56:06.062267Z",
  "source": "yfinance",
  "degraded": true,
  "validation": {
-  "spy_max_diff_pct": 0.0,
+  "spy_max_diff_pct": 0.045,
   "vix_max_diff_pct": 3.68,
-  "qqq_spy_ret_corr_10d": 0.946,
+  "qqq_spy_ret_corr_10d": 0.953,
   "fmp_vs_yf_date_gap_days": 0,
   "passed": false
  },
@@ -13,11 +13,11 @@
   "cross-validation failed; treat QQQ indicators as unverified"
  ],
  "qqq": {
-  "rows": 892,
-  "last_date": "2026-12-30"
+  "rows": 893,
+  "last_date": "2026-12-31"
  },
  "vix": {
-  "rows": 877,
-  "last_date": "2026-12-30"
+  "rows": 878,
+  "last_date": "2026-12-31"
  }
 }
